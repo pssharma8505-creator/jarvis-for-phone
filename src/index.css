@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --c-bg: #00060a;
+  --c-panel: #010d14;
+  --c-panel2: #010f18;
+  --c-border: #0d3347;
+  --c-border-b: #1a5c7a;
+  --c-border-a: #0f4060;
+  --c-pri: #00d4ff;
+  --c-pri-dim: #007a99;
+  --c-pri-gho: #001f2e;
+  --c-acc: #ff6b00;
+  --c-acc2: #ffcc00;
+  --c-amb: #ffb547;
+  --c-green: #00ff88;
+  --c-green-d: #00aa55;
+  --c-red: #ff3355;
+  --c-muted-c: #ff3366;
+  --c-text: #8ffcff;
+  --c-text-dim: #3a8a9a;
+  --c-text-med: #5ab8cc;
+  --c-white: #d8f8ff;
+  --c-dark: #000d14;
+  --c-bar-bg: #011520;
+  --font-display: 'Bahnschrift', 'Segoe UI', 'SF Pro Display', 'Helvetica Neue', 'Noto Sans', 'DejaVu Sans', sans-serif;
+  --font-mono: 'Cascadia Mono', 'Consolas', 'SF Mono', 'Menlo', 'DejaVu Sans Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100dvh;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+  background-color: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--font-display);
+}
+
+.pb-safe {
+  padding-bottom: max(0.35rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse {
+    animation: none !important;
+  }
+}
+
+.font-hud {
+  font-family: var(--font-display);
+}
+
+.font-hud-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom thin HUD scrollbars matching gui/style.py scroll_css() */
+.hud-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 0px;
+}
+
+.hud-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hud-scroll::-webkit-scrollbar-thumb {
+  background: var(--c-border-b);
+}
+
+.hud-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--c-pri-dim);
+}
+
+/* Range slider matching gui/look.py AppearanceOverlay slider */
+input[type="range"].hud-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: var(--c-border-a);
+  outline: none;
+}
+
+input[type="range"].hud-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--c-bg);
+  border: 2px solid var(--c-pri);
+  cursor: pointer;
+}
+
+input[type="range"].hud-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--c-bg);
+  border: 2px solid var(--c-pri);
+  cursor: pointer;
+}

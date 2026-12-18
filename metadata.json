@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix J.A.R.V.I.S — Mark LVIII",
+  "description": "The Ultimate Personal AI Assistant HUD — Mark LVIII with Gemini Live API, Arc Core, 3D Holographic Face Mesh, Reactor Core, Appearance Customizer, Background Tasks, Routines, Memory, Plugins, Remote Control, and Lock Screen.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
